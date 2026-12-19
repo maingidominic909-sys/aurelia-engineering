@@ -1899,3 +1899,170 @@ dialog {
 .service-chapter+.service-chapter{margin-top:clamp(42px,7vw,100px)}.chapter-head{display:flex;align-items:end;justify-content:space-between;gap:15px;border-bottom:2px solid var(--blue);padding-bottom:13px;margin-bottom:18px}.chapter-head .eyebrow{margin:0}.chapter-head h2{font-size:clamp(36px,5.1vw,76px)}.chapter-stories{display:grid;grid-template-columns:1.12fr .88fr;gap:clamp(16px,3vw,40px)}.chapter-stories .service-story{margin:0;padding:0;border:0;display:grid;grid-template-columns:minmax(0,1fr);gap:13px;align-content:start}.chapter-stories .service-story:first-child{grid-column:span 2;grid-template-columns:1.52fr 1fr;align-items:center;padding:clamp(13px,2vw,30px);background:var(--paper);gap:clamp(17px,5vw,70px)}.chapter-stories .service-story:nth-child(2) .photo{order:0;--ratio:1.56}.chapter-stories .service-story:nth-child(3) .photo{--ratio:1.8}.chapter-stories .service-story:nth-child(3){margin-top:clamp(15px,3vw,42px)}.chapter-stories .service-story:nth-child(2) h2,.chapter-stories .service-story:nth-child(3) h2{font-size:clamp(30px,3.6vw,55px)}.chapter-stories .service-story>div{padding-left:13px}.chapter-stories .service-story>div .eyebrow{margin-bottom:10px}.chapter-stories .service-story h2+p{margin-top:9px}.chapter-stories .quiet-link{padding:5px 0 8px}.chapter-stories .line-link{margin-top:4px}.chapter-stories .service-story:first-child .photo{--ratio:1.55}
 .equipment-feature:first-child .equipment-photos .photo+.photo{width:74%;margin:-14px 0 0 auto;position:relative;padding:5px;background:white;--ratio:1.82}.contact-layout{align-items:start}.contact-context{margin-top:22px;--ratio:1.65}.contact-context>p{padding-top:10px;border-top:1px solid var(--line);margin-top:12px}.contact-layout form{align-self:start}
 @media(max-width:740px){.about-process>.photo{width:100%;--ratio:1.71}.chapter-head{display:grid;gap:7px}.chapter-stories{grid-template-columns:1fr;gap:20px}.chapter-stories .service-story:first-child{grid-column:auto;grid-template-columns:1fr}.chapter-stories .service-story:nth-child(3){margin:0}.chapter-stories .service-story:nth-child(2) .photo,.chapter-stories .service-story:nth-child(3) .photo{--ratio:1.75}.contact-layout{grid-template-columns:1fr}.contact-context{--ratio:2.08}}
+
+
+
+/* Aurelia refinement pass — stronger hierarchy, clearer water-service story, and responsive polish. */
+:root {
+  --paper: #f3f2ed;
+  --ink: #17232b;
+  --muted: #58656d;
+  --line: #d4dadd;
+  --blue: #258bd0;
+  --link: #176da9;
+  --field: #14232d;
+  --field-copy: #dce6eb;
+  --field-rule: #ffffff2b;
+  --field-blue: #8bd0fb;
+}
+body { color: var(--ink); background: #fff; }
+h1, h2, h3 { text-wrap: balance; }
+p { line-height: 1.72; }
+.photo .frame { background: #dce5e9; }
+.photo img { backface-visibility: hidden; }
+figcaption { font-size: 9px; line-height: 1.5; }
+
+/* Homepage: keep the drilling image readable and give the message a clear contrast zone. */
+.hero-signature { isolation: isolate; }
+.hero-signature .hero-media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(90deg, #101a21d9 0%, #101a21a6 37%, #101a2130 72%, #101a2110 100%),
+              linear-gradient(0deg, #101a2180 0%, transparent 48%);
+}
+.hero-signature .hero-words {
+  z-index: 2;
+  max-width: min(850px, 78vw);
+  padding-inline: clamp(25px, 8vw, 132px);
+}
+.hero-signature h1 {
+  max-width: 10ch;
+  font-size: clamp(58px, 8.1vw, 128px);
+  line-height: .9;
+  letter-spacing: -.052em;
+}
+.hero-signature .hero-words p {
+  max-width: 42ch;
+  color: #f1f5f7;
+  font-size: clamp(15px, 1.35vw, 19px);
+}
+.hero-signature .hero-words .line-link {
+  min-height: 50px;
+  padding: 0 17px;
+  border: 1px solid #ffffffa8;
+  color: #fff;
+  background: #176da9;
+}
+.hero-signature .hero-words .line-link:hover {
+  background: #258bd0;
+  border-color: #258bd0;
+}
+.hero-signature .hero-media .frame img {
+  object-position: center 48%;
+}
+.hero-signature .hero-media figcaption {
+  position: absolute;
+  z-index: 2;
+  right: var(--gutter);
+  bottom: 18px;
+  color: #fff;
+  text-shadow: 0 1px 8px #000;
+}
+
+/* More intentional rhythm and larger photographic moments. */
+.section { padding-block: clamp(72px, 9vw, 144px); }
+.field { padding-block: clamp(75px, 10vw, 155px); }
+.field .section-head { align-items: end; }
+.field .section-head p { color: #c5d1d7; max-width: 34ch; }
+.field-grid { grid-template-columns: 1.15fr .85fr; gap: clamp(12px, 2vw, 28px); }
+.field-grid .photo:first-child { grid-column: 1; grid-row: span 2; }
+.field-grid .photo:nth-child(4) { grid-column: 2; }
+.field-grid .photo:nth-child(2) .frame,
+.field-grid .photo:nth-child(3) .frame { --ratio: 1.5; }
+.field-grid .photo:first-child .frame { --ratio: .94; }
+.field-grid .photo figcaption { color: #c5d1d7; }
+.scope { padding-block: 21px; transition: padding .25s ease, border-color .25s ease; }
+.scope:hover { padding-inline: 10px; border-color: var(--blue); }
+.scope h3 { font-size: clamp(26px, 3vw, 40px); }
+.scope p { max-width: 52ch; }
+.service-lead h2 { max-width: 8ch; }
+.home-about { align-items: center; }
+.home-about > .photo { width: 100%; }
+.home-about > div { max-width: 540px; }
+.feature-head { padding-bottom: 22px; border-bottom: 1px solid var(--line); }
+.feature-photograph .photo .frame { --ratio: 2.25; }
+
+/* Premium surfaces and quieter interaction states. */
+.button { min-height: 50px; padding-inline: 19px; letter-spacing: .025em; }
+.masthead { backdrop-filter: saturate(135%) blur(12px); }
+.masthead.is-scrolled { box-shadow: 0 8px 28px #15263012; }
+.masthead-links a { font-size: 12px; letter-spacing: .055em; }
+.masthead-action { font-weight: 700; letter-spacing: .04em; }
+.footer-main { padding-top: 64px; }
+.footer-end { align-items: center; }
+.footer-end details { max-width: 680px; }
+
+/* Services, equipment and enquiry pages share a consistent editorial grid. */
+.service-chapter .chapter-head { border-bottom-width: 1px; }
+.chapter-stories .service-story:first-child { border: 1px solid var(--line); }
+.equipment-feature { padding-block: 34px 58px; }
+.equipment-feature h2 { max-width: 9ch; }
+.contact-layout { gap: clamp(30px, 6vw, 90px); }
+.contact-layout form {
+  padding: clamp(20px, 3vw, 38px);
+  background: #f7f8f8;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--blue);
+}
+.contact-layout form label { color: #26343c; }
+.contact-layout input, .contact-layout select, .contact-layout textarea {
+  border-color: #c4cdd1;
+  background: #fff;
+  transition: border-color .2s, box-shadow .2s;
+}
+.contact-layout input:focus, .contact-layout select:focus, .contact-layout textarea:focus {
+  border-color: var(--link);
+  box-shadow: 0 0 0 3px #258bd01a;
+  outline: 0;
+}
+.contact-layout textarea { min-height: 135px; }
+
+/* Mobile is composed as its own layout, not a compressed desktop page. */
+@media (max-width: 740px) {
+  .hero-signature .hero-media::after {
+    background: linear-gradient(0deg, #101a21f5 0%, #101a21c9 34%, #101a2140 73%, #101a2115 100%);
+  }
+  .hero-signature .hero-words {
+    max-width: none;
+    padding: 75px var(--gutter) 65px;
+  }
+  .hero-signature h1 { max-width: 9ch; font-size: clamp(48px, 11.8vw, 76px); }
+  .hero-signature .hero-words p { max-width: 34ch; font-size: 14px; }
+  .hero-signature .hero-media figcaption {
+    right: var(--gutter);
+    bottom: 10px;
+    font-size: 8px;
+  }
+  .field-grid { grid-template-columns: 1fr 1fr; gap: 9px; }
+  .field-grid .photo:first-child { grid-column: 1/-1; grid-row: auto; }
+  .field-grid .photo:first-child .frame { --ratio: 1.28; }
+  .field-grid .photo:nth-child(4) { grid-column: 1/-1; }
+  .field-grid .photo:nth-child(2) .frame,
+  .field-grid .photo:nth-child(3) .frame { --ratio: .95; }
+  .field-grid figcaption { font-size: 8px; letter-spacing: .07em; }
+  .section { padding-block: 66px; }
+  .home-about > .photo { order: 0; }
+  .feature-photograph .photo .frame { --ratio: 1.25; }
+  .contact-layout form { padding: 18px 14px; }
+  .form-grid { gap: 12px; }
+}
+@media (max-width: 390px) {
+  .hero-signature h1 { font-size: 47px; }
+  .brand-sub { letter-spacing: .08em; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .scope, .masthead, .masthead-links a::after { transition: none !important; }
+}
