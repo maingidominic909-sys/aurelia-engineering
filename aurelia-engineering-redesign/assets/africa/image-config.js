@@ -1,115 +1,104 @@
-/* Central, editable local photo registry. All photographs are locally stored, traced to Wikimedia Commons, and credited in the site footer. */
-(() => {
-  const base='/assets/africa/';
-  const files={
-    ke_boreholes_malindi:'ke_boreholes_malindi.jpg',ke_borehole_manual:'ke_borehole_manual.jpg',ke_waterpoint_kuria:'ke_waterpoint_kuria.jpg',ke_groundwater_kuria:'ke_groundwater_kuria.jpg',ke_tank_gachie:'ke_tank_gachie.jpg',ke_tank_tower:'ke_tank_tower.jpg',ke_tanks_rongai:'ke_tanks_rongai.jpg',ke_rainwater:'ke_rainwater.jpg',ke_sanawa_dam:'ke_sanawa_dam.jpg',ke_bura_water_treatment:'ke_bura_water_treatment.jpg',ke_dam_liner:'ke_dam_liner.jpg',ke_irrigated_farm:'ke_irrigated_farm.jpg',ke_concrete_workers:'ke_concrete_workers.jpg',ke_tower_crane:'ke_tower_crane.jpg',ke_kiambu_road_01:'ke_kiambu_road_01.jpg',ke_kiambu_road_02:'ke_kiambu_road_02.jpg',ke_samburu_road:'ke_samburu_road.jpg',ke_traditional_house:'ke_traditional_house.jpg',ke_building_walls:'ke_building_walls.jpg',ke_residential_build:'ke_residential_build.jpg',ke_mjengo:'ke_mjengo.jpg',ke_fixing_design:'ke_fixing_design.jpg',ke_painting:'ke_painting.jpg',ke_mason:'ke_mason.jpg',ke_kazi:'ke_kazi.jpg',ke_foundation:'ke_foundation.jpg',ke_workers_01:'ke_workers_01.jpg',ke_workers_2a:'ke_workers_2a.jpg',ke_workers_3:'ke_workers_3.jpg',ke_workers_3a:'ke_workers_3a.jpg',ke_workers_4:'ke_workers_4.jpg',ke_workers_4a:'ke_workers_4a.jpg',ke_workers_5a:'ke_workers_5a.jpg',ke_workers_6a:'ke_workers_6a.jpg',ke_workers_7a:'ke_workers_7a.jpg',ke_workers_8a:'ke_workers_8a.jpg',ke_workers_9a:'ke_workers_9a.jpg',ke_solar_install:'ke_solar_install.jpg',ke_royalty_house_01:'ke_royalty_house_01.jpg',ke_royalty_house_02:'ke_royalty_house_02.jpg',ke_athi_river_bridge:'ke_athi_river_bridge.jpg',ke_constructions_stage:'ke_constructions_stage.jpg',ke_bridge_engineer:'ke_bridge_engineer.jpg',ke_bridge_formworks:'ke_bridge_formworks.jpg',ke_bridge_girder_launch:'ke_bridge_girder_launch.jpg',ke_road_bulldozer:'ke_road_bulldozer.jpg',ke_front_loader:'ke_front_loader.jpg',ke_scaffolding_dusk:'ke_scaffolding_dusk.jpg',ke_athi_bridge_piers:'ke_athi_bridge_piers.jpg',ke_ecosan_pits:'ke_ecosan_pits.jpg',ke_greywater_treatment:'ke_greywater_treatment.jpg',ke_water_quality_lab_technician:'ke_water_quality_lab_technician.jpg',ke_water_quality_reagents:'ke_water_quality_reagents.jpg',ke_facultative_pond:'ke_facultative_pond.jpg',ke_water_pump_installation:'ke_water_pump_installation.jpg',ke_water_pump_mau:'ke_water_pump_mau.jpg',ke_pump_service_flow:'ke_pump_service_flow.jpg',ke_water_access_machakos:'ke_water_access_machakos.jpg',ke_rainwater_nakuru:'ke_rainwater_nakuru.jpg'
-  };
-  const p=k=>base+files[k];
-  const library=Object.keys(files).map(p);
-  let groups=[
-    ['ke_boreholes_malindi','ke_boreholes_malindi','ke_boreholes_malindi','ke_borehole_manual','ke_groundwater_kuria'],
-    ['ke_waterpoint_kuria','ke_boreholes_malindi','ke_borehole_manual','ke_groundwater_kuria','ke_boreholes_malindi','ke_boreholes_malindi','ke_waterpoint_kuria','ke_groundwater_kuria','ke_groundwater_kuria','ke_tank_tower','ke_tank_gachie','ke_tanks_rongai'],
-    ['ke_waterpoint_kuria','ke_tank_tower','ke_tanks_rongai','ke_tank_gachie','ke_solar_install','ke_waterpoint_kuria','ke_rainwater','ke_groundwater_kuria','ke_boreholes_malindi','ke_boreholes_malindi','ke_groundwater_kuria','ke_sanawa_dam'],
-    ['ke_tank_tower','ke_tank_gachie','ke_tanks_rongai','ke_rainwater','ke_waterpoint_kuria','ke_sanawa_dam','ke_groundwater_kuria','ke_dam_liner','ke_irrigated_farm','ke_kiambu_road_01','ke_kiambu_road_02','ke_samburu_road','ke_groundwater_kuria','ke_concrete_workers'],
-    ['ke_bura_water_treatment','ke_waterpoint_kuria','ke_groundwater_kuria','ke_waterpoint_kuria','ke_tank_tower','ke_tank_gachie','ke_tanks_rongai','ke_rainwater','ke_sanawa_dam','ke_dam_liner','ke_boreholes_malindi','ke_borehole_manual','ke_groundwater_kuria','ke_irrigated_farm'],
-    ['ke_kiambu_road_01','ke_kiambu_road_02','ke_samburu_road','ke_tower_crane','ke_concrete_workers','ke_foundation','ke_dam_liner','ke_mjengo','ke_building_walls','ke_kazi','ke_boreholes_malindi','ke_boreholes_malindi','ke_sanawa_dam','ke_traditional_house','ke_workers_01'],
-    ['ke_tower_crane','ke_foundation','ke_traditional_house','ke_building_walls','ke_residential_build','ke_mjengo','ke_fixing_design','ke_kazi','ke_mason','ke_painting'],
-    ['ke_solar_install','ke_tower_crane','ke_concrete_workers','ke_foundation','ke_residential_build','ke_mjengo','ke_fixing_design','ke_painting','ke_mason','ke_kazi','ke_boreholes_malindi','ke_boreholes_malindi','ke_groundwater_kuria'],
-    ['ke_irrigated_farm','ke_dam_liner','ke_rainwater','ke_sanawa_dam','ke_groundwater_kuria','ke_waterpoint_kuria','ke_tank_gachie','ke_tanks_rongai','ke_tank_tower','ke_bura_water_treatment','ke_groundwater_kuria'],
-    ['ke_sanawa_dam','ke_groundwater_kuria','ke_waterpoint_kuria','ke_dam_liner','ke_rainwater','ke_bura_water_treatment','ke_tank_gachie','ke_tank_tower','ke_tanks_rongai','ke_irrigated_farm','ke_kiambu_road_01','ke_samburu_road'],
-    ['ke_tower_crane','ke_kiambu_road_01','ke_kiambu_road_02','ke_concrete_workers','ke_tank_tower'],
-    ['ke_concrete_workers','ke_foundation','ke_residential_build','ke_tower_crane','ke_boreholes_malindi','ke_borehole_manual','ke_waterpoint_kuria','ke_sanawa_dam','ke_groundwater_kuria','ke_dam_liner','ke_irrigated_farm','ke_solar_install','ke_building_walls','ke_mjengo','ke_traditional_house']
-  ].map(row=>row.map(p));
-  groups=[
-    ['ke_boreholes_malindi','ke_borehole_manual','ke_boreholes_malindi','ke_boreholes_malindi','ke_boreholes_malindi'],
-    ['ke_waterpoint_kuria','ke_groundwater_kuria','ke_borehole_manual','ke_groundwater_kuria'],
-    ['ke_water_pump_installation',null,null,null,null,null,null,'ke_pump_service_flow'],
-    ['ke_tank_gachie','ke_tank_tower','ke_tanks_rongai','ke_rainwater',null,null,'ke_water_pump_mau',null,null,null,null,null,null,'ke_rainwater_nakuru'],
-    ['ke_water_quality_lab_technician','ke_water_quality_reagents',null,null,null,null,null,null,'ke_waterpoint_kuria','ke_bura_water_treatment',null,null,null,'ke_facultative_pond'],
-    ['ke_kiambu_road_01','ke_kiambu_road_02','ke_road_bulldozer',null,null,null,null,null,'ke_bridge_girder_launch','ke_concrete_workers','ke_foundation',null,null,'ke_samburu_road','ke_athi_bridge_piers'],
-    ['ke_residential_build','ke_royalty_house_01',null,'ke_scaffolding_dusk',null,null,'ke_fixing_design','ke_mjengo','ke_kazi','ke_building_walls','ke_traditional_house',null,'ke_painting',null,null,null,null,null],
-    ['ke_solar_install',null,null,'ke_water_pump_installation'],
-    [null,'ke_irrigated_farm','ke_greywater_treatment',null,null,null,'ke_facultative_pond','ke_water_access_machakos',null,null,'ke_dam_liner','ke_sanawa_dam'],
-    [null,null,null,null,null,null,null,'ke_ecosan_pits'],
-    [null,null,'ke_road_bulldozer',null,'ke_tower_crane'],
-    [null,null,null,null,null,null,null,null,'ke_bridge_engineer']
-  ].map(row=>row.map(k=>k?p(k):null));
-  const serviceDefaults=[
-    ['ke_boreholes_malindi','ke_borehole_manual','ke_boreholes_malindi','ke_boreholes_malindi','ke_boreholes_malindi','ke_borehole_manual','ke_boreholes_malindi','ke_groundwater_kuria'],
-    ['ke_waterpoint_kuria','ke_groundwater_kuria','ke_borehole_manual','ke_boreholes_malindi','ke_waterpoint_kuria','ke_water_quality_lab_technician'],
-    ['ke_water_pump_installation','ke_pump_service_flow','ke_water_pump_mau','ke_solar_install'],
-    ['ke_tank_gachie','ke_tank_tower','ke_tanks_rongai','ke_rainwater','ke_rainwater_nakuru','ke_waterpoint_kuria'],
-    ['ke_water_quality_lab_technician','ke_water_quality_reagents','ke_bura_water_treatment','ke_greywater_treatment','ke_facultative_pond','ke_ecosan_pits'],
-    ['ke_road_bulldozer','ke_kiambu_road_01','ke_kiambu_road_02','ke_samburu_road','ke_athi_river_bridge','ke_bridge_formworks','ke_bridge_girder_launch','ke_athi_bridge_piers','ke_front_loader'],
-    ['ke_residential_build','ke_royalty_house_01','ke_royalty_house_02','ke_scaffolding_dusk','ke_fixing_design','ke_mjengo','ke_kazi','ke_building_walls','ke_traditional_house','ke_painting','ke_mason','ke_foundation','ke_concrete_workers'],
-    ['ke_solar_install','ke_water_pump_installation','ke_pump_service_flow','ke_water_pump_mau','ke_tower_crane','ke_bridge_engineer','ke_front_loader'],
-    ['ke_irrigated_farm','ke_dam_liner','ke_rainwater','ke_sanawa_dam','ke_water_access_machakos','ke_waterpoint_kuria'],
-    ['ke_greywater_treatment','ke_ecosan_pits','ke_facultative_pond','ke_bura_water_treatment','ke_dam_liner','ke_sanawa_dam','ke_rainwater_nakuru'],
-    ['ke_road_bulldozer','ke_front_loader','ke_tower_crane','ke_boreholes_malindi','ke_water_pump_installation','ke_solar_install'],
-    ['ke_bridge_engineer','ke_athi_river_bridge','ke_bridge_formworks','ke_water_quality_lab_technician','ke_kiambu_road_01','ke_bura_water_treatment','ke_foundation']
-  ].map(row=>row.map(p));
-  const aliases={
-    'photo-1504307651254-35680f356dfd':p('ke_boreholes_malindi'),'photo-1516937941344-00b4e0337589':p('ke_concrete_workers'),'photo-1581092921461-eab62e97a780':p('ke_waterpoint_kuria'),'photo-1541888946425-d81bb19240f5':p('ke_boreholes_malindi'),'photo-1532094349884-543bc11b234d':p('ke_bura_water_treatment'),'photo-1519608487953-e999c86e7455':p('ke_dam_liner'),'photo-1486406146926-c627a92ad1ab':p('ke_tower_crane'),'photo-1500382017468-9049fed747ef':p('ke_irrigated_farm'),'photo-1581092160562-40aa08e78837':p('ke_residential_build'),'photo-1580901368919-7738efb0f87e':p('ke_boreholes_malindi'),'photo-1497366216548-37526070297c':p('ke_building_walls'),'photo-1487958449943-2429e8be8625':p('ke_mjengo'),'photo-1511818966892-d7d671e672a2':p('ke_kiambu_road_01'),'photo-1503387762-592deb58ef4e':p('ke_tower_crane'),'photo-1523413651479-597eb2da0ad6':p('ke_foundation'),'photo-1464938050520-ef2270bb8ce8':p('ke_samburu_road'),'photo-1473341304170-971dccb5ac1e':p('ke_sanawa_dam'),'photo-1541976590-713941681591':p('ke_dam_liner'),'photo-1590725140246-20acdee442be':p('ke_tank_tower'),'photo-1497366811353-6870744d04b2':p('ke_residential_build'),'photo-1518005020951-eccb494ad742':p('ke_irrigated_farm'),'photo-1504917595217-d4dc5ebe6122':p('ke_boreholes_malindi')
-  };
-  const alt={
-    [p('ke_boreholes_malindi')]:'Water-borehole drilling activity with local site team in Burangi, Malindi, Kenya.',[p('ke_borehole_manual')]:'Manual borewell drilling along a riverbank in Kenya; not a truck-mounted rig.',[p('ke_waterpoint_kuria')]:'A community water point with a chlorine dispenser in Kuria East, Migori County, Kenya.',[p('ke_groundwater_kuria')]:'A rehabilitated groundwater collection point in Kuria-Migori County, Kenya.',[p('ke_tank_gachie')]:'Domestic rainwater tank on a home in Gachie, Kiambu County, Kenya.',[p('ke_tank_tower')]:'Elevated water storage tower in Ongata Rongai, Kajiado County, Kenya.',[p('ke_tanks_rongai')]:'Water storage tanks in Rongai, Kenya.',[p('ke_rainwater')]:'Rainwater-harvesting storage tank at a home in Gachie, Kiambu County, Kenya.',[p('ke_sanawa_dam')]:'Section of Sanawa Dam in Kuria, Migori County, Kenya.',[p('ke_bura_water_treatment')]:'Bura-Tana water works in Kenya, showing elevated storage and site structures.',[p('ke_dam_liner')]:'Community members installing an earthen dam liner for runoff storage and small-scale irrigation in Kenya.',[p('ke_irrigated_farm')]:'Pineapple farmland in Central Kenya near Thika.',[p('ke_concrete_workers')]:'Construction workers preparing concrete materials on a building site in Embu County, Kenya.',[p('ke_tower_crane')]:'Tower crane at an active construction site in Nairobi CBD, Kenya.',[p('ke_kiambu_road_01')]:'B3 road corridor in Kiambu County, Kenya.',[p('ke_kiambu_road_02')]:'B3 road corridor in Kiambu County, Kenya.',[p('ke_samburu_road')]:'A2 road passing Mount Ololokwe in Samburu County, Northern Kenya.',[p('ke_traditional_house')]:'Rural Kenyan house construction using timber and local materials.',[p('ke_building_walls')]:'Stone wall construction in Kenya.',[p('ke_residential_build')]:'Masonry work at a residential construction site in Kenya.',[p('ke_mjengo')]:'Construction workers building a masonry structure in Kenya.',[p('ke_fixing_design')]:'Workers on a Kenyan building construction site.',[p('ke_painting')]:'A tradesperson painting an office in Nairobi, Kenya.',[p('ke_mason')]:'A Kenyan mason finishing house masonry work in Embu.',[p('ke_kazi')]:'Building construction in Kenya.',[p('ke_foundation')]:'Foundation work for a house in Kenya.',[p('ke_workers_01')]:'Construction workers preparing concrete materials at a site in Embu, Kenya.',[p('ke_workers_2a')]:'Concrete preparation work by Kenyan construction workers in Embu.',[p('ke_workers_3')]:'Concrete preparation at a building site in Embu, Kenya.',[p('ke_workers_3a')]:'Concrete preparation at a building site in Embu, Kenya.',[p('ke_workers_4')]:'Concrete preparation at a building site in Embu, Kenya.',[p('ke_workers_4a')]:'Concrete preparation at a building site in Embu, Kenya.',[p('ke_workers_5a')]:'Construction workers preparing a concrete mix in Embu, Kenya.',[p('ke_workers_6a')]:'Construction workers preparing concrete on a Kenyan building site.',[p('ke_workers_7a')]:'Building-site concrete preparation in Embu County, Kenya.',[p('ke_workers_8a')]:'Building-site concrete preparation in Embu County, Kenya.',[p('ke_workers_9a')]:'Construction workers preparing concrete in Embu, Kenya.',[p('ke_solar_install')]:'Solar power equipment and battery storage installation in Kenya.',
-  };
-  Object.assign(alt,{
-    [p('ke_royalty_house_01')]:'Royalty House and Imperial Chambers buildings under construction on Moi Avenue in Nairobi, Kenya; photographed in 2025.',
-    [p('ke_royalty_house_02')]:'Second view of Royalty House and Imperial Chambers construction on Moi Avenue, Nairobi, Kenya; photographed in 2025.',
-    [p('ke_athi_river_bridge')]:'Athi River Super Bridge construction in Kenya, showing bridge works in progress.',
-    [p('ke_constructions_stage')]:'Construction-stage view of bridge piers for the Athi River Super Bridge in Kenya.',
-    [p('ke_bridge_engineer')]:'Engineer inspecting completed bridge piers at the Athi River Super Bridge in Kenya; illustrative reference photograph.',
-    [p('ke_bridge_formworks')]:'Formwork assembly around a bridge pier during Athi River Super Bridge construction in Kenya.',
-    [p('ke_bridge_girder_launch')]:'Girder launch work during construction of the Athi River Super Bridge in Kenya.',
-    [p('ke_road_bulldozer')]:'Bulldozer at a Kenyan road works site; construction machinery in a local setting.',
-    [p('ke_front_loader')]:'Front loader at Lake Naivasha, Kenya; illustrative construction-equipment reference.',
-    [p('ke_scaffolding_dusk')]:'Scaffolding at a Nairobi building construction site at dusk; photographed in 2014.',
-    [p('ke_athi_bridge_piers')]:'Bridge piers under construction at the Athi River Super Bridge in Kenya.',
-    [p('ke_ecosan_pits')]:'Construction of coral-limestone-lined sanitation pits for a pilot ecological sanitation project in Mombasa, Kenya.',
-    
-    
-  });
-  Object.assign(alt,{
-    [p('ke_greywater_treatment')]:'Constructed greywater-treatment wetland at Crater View secondary school in Nakuru, Kenya.',
-    [p('ke_water_quality_lab_technician')]:'Water-quality technician presenting laboratory testing methods at the Ruai treatment project in Kenya.',
-    [p('ke_water_quality_reagents')]:'Water-analysis reagents and laboratory apparatus used in the Ruai wastewater project, Kenya.',
-    [p('ke_facultative_pond')]:'Wastewater facultative treatment pond at the Ruai treatment project in Kenya.',
-    [p('ke_water_pump_installation')]:'Technicians installing water pumps coupled with electric motors in Kenya; plumbing, welding and electrical work are visible.',
-    [p('ke_water_pump_mau')]:'Water pipeline crossing forested landscape in the Mau region of Kenya.',
-    [p('ke_pump_service_flow')]:'Water flowing from a pump after servicing in Kenya.',
-    [p('ke_water_access_machakos')]:'Community water storage and irrigation activity in Machakos County, Kenya.',
-    [p('ke_rainwater_nakuru')]:'Rainwater harvesting gutters feeding a storage tank at a nursery facility in Nakuru, Kenya.'
-  });
-  const cc='https://creativecommons.org/licenses/by-sa/4.0/';
-  const credit=(asset,file,author,license='CC BY-SA 4.0',licenceUrl=cc)=>({asset,file,author,license,licenceUrl,url:'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(file).replaceAll('%20','_')});
-  const credits=[
-    credit('ke_solar_install.jpg','Solar Installation in Kenya.jpg','PowerAfricaSolar'),
-    credit('ke_boreholes_malindi.jpg','Boreholes.jpg','Mjerumani'),credit('ke_borehole_manual.jpg','Drilling for Water Manually in Kenya.jpg','Stevemugo'),credit('ke_waterpoint_kuria.jpg','Water point - Kegonche village-Kuria East Sub County.jpg','Queen Asali'),credit('ke_groundwater_kuria.jpg','Ground water in Kuria-Migori County, Kenya.jpg','Queen Asali'),credit('ke_tank_gachie.jpg','Water Tank- Gachie.jpg','Queen Asali'),credit('ke_tank_tower.jpg','Water tank tower.jpg','Queen Asali'),credit('ke_tanks_rongai.jpg','Water tanks - Rongai, Kenya.jpg','Queen Asali'),credit('ke_rainwater.jpg','Rain water harvesting-Kenya.jpg','Queen Asali'),credit('ke_sanawa_dam.jpg','Sanawa Dam.jpg','Queen Asali'),credit('ke_bura_water_treatment.jpg','Water treatment works Bura-Tana, Kenya.jpg','Jerome KL'),credit('ke_dam_liner.jpg','Dam Liner Fixing Activity 01.jpg','Synjagu'),credit('ke_irrigated_farm.jpg','2011-03-11 11-42-05 Kenya Central Thika.jpg','Hansueli Krapf','CC BY-SA 3.0','https://creativecommons.org/licenses/by-sa/3.0/'),credit('ke_concrete_workers.jpg','Construction site workers loading water, sand, ballast and cememt into a concrete mixer in Embu, Kenya.jpg','Mugambi Muriuki'),credit('ke_tower_crane.jpg','Tower crane at a construction site in Nairobi CBD.jpg','Samuel Kiongo','CC0 1.0','https://creativecommons.org/publicdomain/zero/1.0/'),credit('ke_kiambu_road_01.jpg','B3 in Kiambu County 01.jpg','flightlog','CC BY 2.0','https://creativecommons.org/licenses/by/2.0/'),credit('ke_kiambu_road_02.jpg','B3 in Kiambu County 02.jpg','flightlog','CC BY 2.0','https://creativecommons.org/licenses/by/2.0/'),credit('ke_samburu_road.jpg','A2 Road passing around Mount Ololokwe in Samburu County, Northern Kenya (2023).jpg','Ninara','CC BY 2.0','https://creativecommons.org/licenses/by/2.0/'),credit('ke_traditional_house.jpg','Building a traditional house.jpg','Woodwayne'),credit('ke_building_walls.jpg','Building Walls.jpg','Woodwayne'),credit('ke_residential_build.jpg','Men at work in a residential house construction site.jpg','Maina Pat Mbae'),credit('ke_mjengo.jpg','Mjengo In Africa.jpg','Paulwanjau'),credit('ke_fixing_design.jpg','Owndesigned.jpg','DENNIS MUGUNA'),credit('ke_painting.jpg','Painting the office, Fundi style.jpg','Sam Morara'),credit('ke_mason.jpg','Turbaned mason.jpg','Kimathinjoki'),credit('ke_kazi.jpg','Kazi za Africa.jpg','Paulwanjau'),credit('ke_foundation.jpg','Contructionfoundation.jpg','DENNIS MUGUNA'),
-    ...[['01','Construction site workers loading water, sand, ballast and cememt into a concrete mixer in Embu, Kenya.jpg'],['2a','Construction site workers loading water, sand, ballast and cememt into a concrete mixer in Embu, Kenya 2a.jpg'],['3','Construction site workers loading water, sand, ballast and cememt into a concrete mixer in Embu, Kenya 3.jpg'],['3a','Construction site workers loading water, sand, ballast and cememt into a concrete mixer in Embu, Kenya 3a.jpg'],['4','Construction site workers loading water, sand, ballast and cememt into a concrete mixer in Embu, Kenya 4.jpg'],['4a','Construction site workers loading water, sand, ballast and cememt into a concrete mixer in Embu, Kenya 4a.jpg'],['5a','Construction site workers loading water, sand, ballast and cememt into a concrete mixer in Embu, Kenya 5a.jpg'],['6a','Construction site workers loading water, sand, ballast and cememt into a concrete mixer in Embu, Kenya 6 a.jpg'],['7a','Construction site workers loading water, sand, ballast and cememt into a concrete mixer in Embu, Kenya 7 a.jpg'],['8a','Construction site workers loading water, sand, ballast and cememt into a concrete mixer in Embu, Kenya 8a.jpg'],['9a','Construction site workers loading water, sand, ballast and cememt into a concrete mixer in Embu, Kenya 9 a.jpg']].map(([n,f])=>credit(`ke_workers_${n}.jpg`,f,'Mugambi Muriuki'))
-  ];
-  window.IMAGE_CONFIG={base,files,library,groups,serviceDefaults,aliases,alt,credits,hero:p('ke_boreholes_malindi'),fallback:p('ke_boreholes_malindi'),homeHero:p('ke_boreholes_malindi'),aboutHero:p('ke_scaffolding_dusk'),servicesHero:p('ke_boreholes_malindi'),projectsHero:p('ke_athi_river_bridge'),equipmentHero:p('ke_boreholes_malindi'),contactHero:p('ke_boreholes_malindi'),equipment:[['ke_boreholes_malindi','ke_boreholes_malindi','ke_boreholes_malindi','ke_boreholes_malindi','ke_groundwater_kuria','ke_borehole_manual','ke_groundwater_kuria'].map(p),[null,'ke_road_bulldozer','ke_front_loader',null,null,null,null,'ke_tower_crane'].map(k=>k?p(k):null),['ke_water_pump_installation','ke_water_quality_lab_technician','ke_solar_install','ke_tanks_rongai','ke_rainwater','ke_waterpoint_kuria'].map(p)]};
-  credits.push(
-    credit('ke_greywater_treatment.jpg','Greywater treatment system (4634602585).jpg','SuSanA Secretariat','CC BY 2.0','https://creativecommons.org/licenses/by/2.0/'),
-    credit('ke_water_quality_lab_technician.jpg','Lab technician explaining about the water quality (7044513871).jpg','SuSanA Secretariat','CC BY 2.0','https://creativecommons.org/licenses/by/2.0/'),
-    credit('ke_water_quality_reagents.jpg','Reagents and apparatus used to analyse the water quality (7044515861).jpg','SuSanA Secretariat','CC BY 2.0','https://creativecommons.org/licenses/by/2.0/'),
-    credit('ke_facultative_pond.jpg','Facultative pond (6898412198).jpg','SuSanA Secretariat','CC BY 2.0','https://creativecommons.org/licenses/by/2.0/'),
-    credit('ke_water_pump_installation.jpg','Installation of water pumps and motors. 01.jpg','Wanderi Wachira'),
-    credit('ke_water_pump_mau.jpg','Water pump running through the mau forest.jpg','Bett Duncan'),
-    credit('ke_pump_service_flow.jpg','Lady Eng 5.jpg','MildredOndusi'),
-    credit('ke_water_access_machakos.jpg','Water access and irrigation is the biggest challenge (5111416419).jpg','McKay Savage','CC BY 2.0','https://creativecommons.org/licenses/by/2.0/'),
-    credit('ke_rainwater_nakuru.jpg','Rainwater system at nursery house - Nakuru London (ROSA project) (3449001593).jpg','SuSanA Secretariat','CC BY 2.0','https://creativecommons.org/licenses/by/2.0/'),
-    credit('ke_royalty_house_01.jpg','Royalty House (Nairobi) + Imperial Chambers (Nairobi), 2025 (01).jpg','Bahnfrend'),
-    credit('ke_royalty_house_02.jpg','Royalty House (Nairobi) + Imperial Chambers (Nairobi), 2025 (02).jpg','Bahnfrend'),
-    credit('ke_athi_river_bridge.jpg','Athi River Super Bridge during construction.jpg','Christian Odhiambo Akuku'),
-    credit('ke_constructions_stage.jpg','Constructions stage.jpg','Christian Odhiambo Akuku'),
-    credit('ke_bridge_engineer.jpg','Eng.Christian Odhiambo Akuku inspecting the finished piers.jpg','Christian Odhiambo Akuku'),
-    credit('ke_bridge_formworks.jpg','Formworks assembly.jpg','Christian Odhiambo Akuku'),
-    credit('ke_bridge_girder_launch.jpg','Girde launching.jpg','Christian Odhiambo Akuku'),
-    credit('ke_road_bulldozer.jpg','Roads in Kenya 02.jpg','flightlog','CC BY 2.0','https://creativecommons.org/licenses/by/2.0/'),
-    credit('ke_front_loader.jpg','Front loader at Lake Naivasha.jpg','Jetam2'),
-    credit('ke_scaffolding_dusk.jpg','2023 (challenge No. 3 - old unpublished pics ) - Day 138 - Scaffoldiing at dusk, Nairobi, Knya 2014 - Flickr - ambabheg.jpg','Forbes Johnston','CC BY 2.0','https://creativecommons.org/licenses/by/2.0/'),
-    credit('ke_athi_bridge_piers.jpg','Athi river super bridge piers.jpg','Christian Odhiambo Akuku'),
-    credit('ke_ecosan_pits.jpg','The beach site - the building of the two coral limestone lined pits of a Fossa alterna (5372105123).jpg','SuSanA Secretariat','CC BY 2.0','https://creativecommons.org/licenses/by/2.0/'),
-  );
-})();
+/* Local reference photography and labelled illustrations. */
+window.IMAGE_CONFIG = {
+  "base": "/assets/africa/",
+  "files": {
+    "ke_storage_inspection": "ke_storage_inspection.webp",
+    "ug_rwamwanja_water": "ug_rwamwanja_water.webp",
+    "ai_tooling": "ai_tooling.webp",
+    "ai_pump": "ai_pump.webp",
+    "ai_survey": "ai_survey.webp",
+    "ai_yield": "ai_yield.webp",
+    "ai_treatment": "ai_treatment.webp",
+    "ai_earthworks": "ai_earthworks.webp",
+    "ai_crew": "ai_crew.webp",
+    "ai_storage": "ai_storage.webp",
+    "ai_new_hero": "new-hero.webp",
+    "ai_new_field": "new-field.webp",
+    "ai_new_home_detail": "new-home-detail.webp",
+    "ai_new_home_casing": "new-home-casing.webp",
+    "ai_new_home_water": "new-home-water.webp",
+    "ai_new_site": "new-site.webp",
+    "ai_new_waterworks": "new-waterworks.webp",
+    "ai_final_about": "final-about.webp",
+    "ai_final_equipment": "final-equipment.webp",
+    "ai_final_contact": "final-contact.webp",
+    "ai_final_services": "final-services.webp",
+    "ai_final_folio_drilling": "final-folio-drilling.webp",
+    "ai_final_folio_water": "final-folio-water.webp",
+    "ai_final_folio_treatment": "final-folio-treatment.webp",
+    "et_signature": "et_signature.webp",
+    "dj_fieldwork": "dj_fieldwork.webp",
+    "ke_malindi_hero": "ke_malindi_hero.webp"
+  },
+  "alt": {
+    "/assets/africa/ke_storage_inspection.webp": "Engineer inspecting concrete water storage tanks in Otho Abwao, Kenya",
+    "/assets/africa/ug_rwamwanja_water.webp": "A woman collecting water at a borehole in Rwamwanja, Uganda",
+    "/assets/africa/ai_tooling.webp": "AI-generated illustration of a button drill bit and drill rod",
+    "/assets/africa/ai_pump.webp": "AI-generated illustration of technicians lowering a submersible pump into borehole casing",
+    "/assets/africa/ai_survey.webp": "AI-generated illustration: A field worker using an electrical resistivity meter for groundwater exploration",
+    "/assets/africa/ai_yield.webp": "AI-generated illustration: A technician recording discharge during a borehole pumping test",
+    "/assets/africa/ai_treatment.webp": "AI-generated illustration: Pressure filtration vessels and pipework in a drinking-water treatment installation",
+    "/assets/africa/ai_earthworks.webp": "AI-generated illustration: A tracked excavator working on a water pipeline trench",
+    "/assets/africa/ai_crew.webp": "AI-generated illustration: Borehole drilling crew reviewing the site beside a water-well rig",
+    "/assets/africa/ai_storage.webp": "AI-generated illustration: An elevated water storage tank and delivery pipe",
+    "/assets/africa/new-hero.webp": "AI-generated illustration: Truck-mounted borehole drilling",
+    "/assets/africa/new-field.webp": "AI-generated illustration: Crew at the drill head",
+    "/assets/africa/new-home-detail.webp": "AI-generated illustration: Button bit and drill rods",
+    "/assets/africa/new-home-casing.webp": "AI-generated illustration: Borehole casing sections",
+    "/assets/africa/new-home-water.webp": "AI-generated illustration: Borehole discharge",
+    "/assets/africa/new-site.webp": "AI-generated illustration: Site reconnaissance",
+    "/assets/africa/new-waterworks.webp": "AI-generated illustration: Completed borehole system concept",
+    "/assets/africa/final-about.webp": "AI-generated illustration: Drilling crew reviewing a site plan beside a water-well truck",
+    "/assets/africa/final-equipment.webp": "AI-generated illustration: Truck-mounted water-well rig showing its mast and rod rack",
+    "/assets/africa/final-contact.webp": "AI-generated illustration: Technician inspecting a solar-powered borehole water point",
+    "/assets/africa/final-services.webp": "AI-generated illustration: Track-mounted freshwater borehole rig working on red soil",
+    "/assets/africa/final-folio-drilling.webp": "AI-generated illustration: Water-well drilling crew and support truck at a rocky site",
+    "/assets/africa/final-folio-water.webp": "AI-generated illustration: Borehole-fed distribution pipes and concrete water storage",
+    "/assets/africa/final-folio-treatment.webp": "AI-generated illustration: Reed-bed wastewater filtration cells and pipework",
+    "/assets/africa/et_signature.webp": "Crew operating a truck-mounted water-well rig in Dire Dawa, Ethiopia",
+    "/assets/africa/dj_fieldwork.webp": "Two crew members checking drilling-fluid viscosity beside a water-well rig in Djibouti",
+    "/assets/africa/ke_malindi_hero.webp": "Water borehole drilling equipment at a site near Malindi, Kenya"
+  },
+  "credits": [
+    {
+      "asset": "ke_storage_inspection.webp",
+      "file": "Water storage tanks in Otho Abwao",
+      "author": "Oertherdb",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Daniel_Oerther_inspecting_water_storage_tanks_in_Otho_Abwao_Kenya.jpg"
+    },
+    {
+      "asset": "ug_rwamwanja_water.webp",
+      "file": "Drilling boreholes for clean water (9084603915)",
+      "author": "Andy Wheatley / DFID",
+      "license": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Drilling_boreholes_for_clean_water_(9084603915).jpg"
+    },
+    {
+      "file": "Freshwater well drilling in Dire Dawa",
+      "author": "Timothy Wilson / DVIDS",
+      "license": "Public domain (U.S. DoD)",
+      "licenceUrl": "https://www.dvidshub.net/about/copyright",
+      "url": "https://www.dvidshub.net/image/433833/navy-seabees-army-civil-affairs-bring-water-dire-dawa",
+      "asset": "et_signature.webp"
+    },
+    {
+      "file": "Well drillers check drilling fluid",
+      "author": "Jennifer Redente / DVIDS",
+      "license": "Public domain (U.S. DoD)",
+      "licenceUrl": "https://www.dvidshub.net/about/copyright",
+      "url": "https://www.dvidshub.net/image/70761/well-drillers-train-sister-unit-take-over-mission-hoa",
+      "asset": "dj_fieldwork.webp"
+    },
+    {
+      "asset": "ke_malindi_hero.webp",
+      "file": "Boreholes.jpg",
+      "author": "Mjerumani",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Boreholes.jpg"
+    }
+  ]
+};
