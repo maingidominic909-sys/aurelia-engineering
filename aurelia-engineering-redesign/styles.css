@@ -141,3 +141,12 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .modal-close,.gallery-prev,.gallery-next{background:#fff;color:#173b5b;border:1px solid #d8e5ed}
 .whatsapp{background:#258bd0}.backtop{background:#258bd0;color:#fff}
 @media(max-width:760px){.nav{height:74px}.brand-emblem,.brand-emblem svg{width:40px;height:40px}.brand-name{font-size:13px}.brand-sub{font-size:8px}.hero{min-height:700px;height:88svh}.hero::before{background:linear-gradient(90deg,rgba(239,248,253,.94),rgba(239,248,253,.72) 65%,rgba(239,248,253,.2)),linear-gradient(0deg,rgba(23,59,91,.24),transparent 60%)}.hero h1{font-size:clamp(43px,11vw,66px)}.hero p{font-size:15px}.section-title{font-size:clamp(33px,9vw,48px)}}
+
+/* Keep the supporting areas as light and open as the main site */
+.footer{background:#eaf5fc;color:#29465d;border-top:1px solid #d8e5ed}
+.footer .brand-name{color:#173b5b}.footer .brand-sub{color:#258bd0}
+.footer p,.footer-bottom,.photo-credits{color:#536d80}
+.footer-links a{color:#31536b}.footer-links a:hover{color:#1679b8}
+.footer h4{color:#173b5b}.footer-bottom{border-color:#d0e1eb}
+.cta-band{background:#eaf5fc;color:#29465d;border-block:1px solid #d8e5ed}
+.cta-band .eyebrow{color:#1679b8}.cta-band h2{color:#173b5b}
