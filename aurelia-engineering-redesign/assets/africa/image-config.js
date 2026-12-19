@@ -99,6 +99,14 @@ window.IMAGE_CONFIG = {
       "license": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "url": "https://commons.wikimedia.org/wiki/File:Boreholes.jpg"
+    },
+    {
+      "asset": "et-signature-portrait.jpg",
+      "file": "Water-well rig mast in Dire Dawa",
+      "author": "U.S. Navy / DVIDS",
+      "license": "Public domain (U.S. DoD)",
+      "licenceUrl": "https://www.dvidshub.net/about/copyright",
+      "url": "https://www.dvidshub.net/news/74325/navy-seabees-army-civil-affairs-bring-water-dire-dawa"
     }
   ]
 };
