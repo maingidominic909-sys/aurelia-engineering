@@ -1,0 +1,605 @@
+{
+  "notice": "Third-party African reference photography; not Aurelia company projects or personnel. Locally resized/compressed; some images are cropped responsively. Original files and licenses are linked per record. CC BY-SA terms apply to adapted files.",
+  "credits": [
+    {
+      "asset": "ke_boreholes_malindi.jpg",
+      "file": "Boreholes.jpg",
+      "author": "Mjerumani",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Boreholes.jpg"
+    },
+    {
+      "asset": "ke_borehole_manual.jpg",
+      "file": "Drilling for Water Manually in Kenya.jpg",
+      "author": "Stevemugo",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Drilling_for_Water_Manually_in_Kenya.jpg"
+    },
+    {
+      "asset": "ke_waterpoint_kuria.jpg",
+      "file": "Water point - Kegonche village-Kuria East Sub County.jpg",
+      "author": "Queen Asali",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Water_point_-_Kegonche_village-Kuria_East_Sub_County.jpg"
+    },
+    {
+      "asset": "ke_groundwater_kuria.jpg",
+      "file": "Ground water in Kuria-Migori County, Kenya.jpg",
+      "author": "Queen Asali",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Ground_water_in_Kuria-Migori_County,_Kenya.jpg"
+    },
+    {
+      "asset": "ke_tank_gachie.jpg",
+      "file": "Water Tank- Gachie.jpg",
+      "author": "Queen Asali",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Water_Tank-_Gachie.jpg"
+    },
+    {
+      "asset": "ke_tank_tower.jpg",
+      "file": "Water tank tower.jpg",
+      "author": "Queen Asali",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Water_tank_tower.jpg"
+    },
+    {
+      "asset": "ke_tanks_rongai.jpg",
+      "file": "Water tanks - Rongai, Kenya.jpg",
+      "author": "Queen Asali",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Water_tanks_-_Rongai,_Kenya.jpg"
+    },
+    {
+      "asset": "ke_rainwater.jpg",
+      "file": "Rain water harvesting-Kenya.jpg",
+      "author": "Queen Asali",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Rain_water_harvesting-Kenya.jpg"
+    },
+    {
+      "asset": "ke_sanawa_dam.jpg",
+      "file": "Sanawa Dam.jpg",
+      "author": "Queen Asali",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Sanawa_Dam.jpg"
+    },
+    {
+      "asset": "ke_bura_water_treatment.jpg",
+      "file": "Water treatment works Bura-Tana, Kenya.jpg",
+      "author": "Jerome KL",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Water_treatment_works_Bura-Tana,_Kenya.jpg"
+    },
+    {
+      "asset": "ke_dam_liner.jpg",
+      "file": "Dam Liner Fixing Activity 01.jpg",
+      "author": "Synjagu",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Dam_Liner_Fixing_Activity_01.jpg"
+    },
+    {
+      "asset": "ke_irrigated_farm.jpg",
+      "file": "2011-03-11 11-42-05 Kenya Central Thika.jpg",
+      "author": "Hansueli Krapf",
+      "license": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:2011-03-11_11-42-05_Kenya_Central_Thika.jpg"
+    },
+    {
+      "asset": "ke_concrete_workers.jpg",
+      "file": "Construction site workers loading water, sand, ballast and cememt into a concrete mixer in Embu, Kenya.jpg",
+      "author": "Mugambi Muriuki",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Construction_site_workers_loading_water,_sand,_ballast_and_cememt_into_a_concrete_mixer_in_Embu,_Kenya.jpg"
+    },
+    {
+      "asset": "ke_tower_crane.jpg",
+      "file": "Tower crane at a construction site in Nairobi CBD.jpg",
+      "author": "Samuel Kiongo",
+      "license": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Tower_crane_at_a_construction_site_in_Nairobi_CBD.jpg"
+    },
+    {
+      "asset": "ke_kiambu_road_01.jpg",
+      "file": "B3 in Kiambu County 01.jpg",
+      "author": "flightlog",
+      "license": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:B3_in_Kiambu_County_01.jpg"
+    },
+    {
+      "asset": "ke_kiambu_road_02.jpg",
+      "file": "B3 in Kiambu County 02.jpg",
+      "author": "flightlog",
+      "license": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:B3_in_Kiambu_County_02.jpg"
+    },
+    {
+      "asset": "ke_samburu_road.jpg",
+      "file": "A2 Road passing around Mount Ololokwe in Samburu County, Northern Kenya (2023).jpg",
+      "author": "Ninara",
+      "license": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:A2_Road_passing_around_Mount_Ololokwe_in_Samburu_County,_Northern_Kenya_(2023).jpg"
+    },
+    {
+      "asset": "ke_traditional_house.jpg",
+      "file": "Building a traditional house.jpg",
+      "author": "Woodwayne",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Building_a_traditional_house.jpg"
+    },
+    {
+      "asset": "ke_building_walls.jpg",
+      "file": "Building Walls.jpg",
+      "author": "Woodwayne",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Building_Walls.jpg"
+    },
+    {
+      "asset": "ke_residential_build.jpg",
+      "file": "Men at work in a residential house construction site.jpg",
+      "author": "Maina Pat Mbae",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Men_at_work_in_a_residential_house_construction_site.jpg"
+    },
+    {
+      "asset": "ke_mjengo.jpg",
+      "file": "Mjengo In Africa.jpg",
+      "author": "Paulwanjau",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Mjengo_In_Africa.jpg"
+    },
+    {
+      "asset": "ke_fixing_design.jpg",
+      "file": "Owndesigned.jpg",
+      "author": "DENNIS MUGUNA",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Owndesigned.jpg"
+    },
+    {
+      "asset": "ke_painting.jpg",
+      "file": "Painting the office, Fundi style.jpg",
+      "author": "Sam Morara",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Painting_the_office,_Fundi_style.jpg"
+    },
+    {
+      "asset": "ke_mason.jpg",
+      "file": "Turbaned mason.jpg",
+      "author": "Kimathinjoki",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Turbaned_mason.jpg"
+    },
+    {
+      "asset": "ke_kazi.jpg",
+      "file": "Kazi za Africa.jpg",
+      "author": "Paulwanjau",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Kazi_za_Africa.jpg"
+    },
+    {
+      "asset": "ke_foundation.jpg",
+      "file": "Contructionfoundation.jpg",
+      "author": "DENNIS MUGUNA",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Contructionfoundation.jpg"
+    },
+    {
+      "asset": "ng_laycon_01.jpg",
+      "file": "Laycon IMG20200424131921 01.jpg",
+      "author": "Olalekan Israel Oduntan",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Laycon_IMG20200424131921_01.jpg"
+    },
+    {
+      "asset": "ng_laycon_02.jpg",
+      "file": "Laycon IMG20200424131921 02.jpg",
+      "author": "Olalekan Israel Oduntan",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Laycon_IMG20200424131921_02.jpg"
+    },
+    {
+      "asset": "ng_laycon_03.jpg",
+      "file": "Laycon IMG20200424131921 03.jpg",
+      "author": "Olalekan Israel Oduntan",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Laycon_IMG20200424131921_03.jpg"
+    },
+    {
+      "asset": "ng_laycon_04.jpg",
+      "file": "Laycon IMG20200424131921 04.jpg",
+      "author": "Olalekan Israel Oduntan",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Laycon_IMG20200424131921_04.jpg"
+    },
+    {
+      "asset": "ng_laycon_05.jpg",
+      "file": "Laycon IMG20200424131921 05.jpg",
+      "author": "Olalekan Israel Oduntan",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Laycon_IMG20200424131921_05.jpg"
+    },
+    {
+      "asset": "ng_laycon_08.jpg",
+      "file": "Laycon IMG20200424131921 08.jpg",
+      "author": "Olalekan Israel Oduntan",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Laycon_IMG20200424131921_08.jpg"
+    },
+    {
+      "asset": "ng_laycon_11.jpg",
+      "file": "Laycon IMG20200424131921 11.jpg",
+      "author": "Olalekan Israel Oduntan",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Laycon_IMG20200424131921_11.jpg"
+    },
+    {
+      "asset": "ng_laycon_12.jpg",
+      "file": "Laycon IMG20200424131921 12.jpg",
+      "author": "Olalekan Israel Oduntan",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Laycon_IMG20200424131921_12.jpg"
+    },
+    {
+      "asset": "ng_borehole_rig.jpg",
+      "file": "Borehole drilling in Luvu Madaki, Nassarawa state.jpg",
+      "author": "Ransome Telli",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Borehole_drilling_in_Luvu_Madaki,_Nassarawa_state.jpg"
+    },
+    {
+      "asset": "ng_borehole_visit.jpg",
+      "file": "I witnessed Borehole drilling.jpg",
+      "author": "Obedmakolo",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:I_witnessed_Borehole_drilling.jpg"
+    },
+    {
+      "asset": "ng_construction_borehole.jpg",
+      "file": "Borehole for Water for Construction building in Awka.jpg",
+      "author": "Johnnybam",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Borehole_for_Water_for_Construction_building_in_Awka.jpg"
+    },
+    {
+      "asset": "ng_water_test.jpg",
+      "file": "Borehole drilling testing the purity of the water.jpg",
+      "author": "Obedmakolo",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Borehole_drilling_testing_the_purity_of_the_water.jpg"
+    },
+    {
+      "asset": "ss_water_drilling_oxfam.jpg",
+      "file": "Drilling for clean water (7534901370).jpg",
+      "author": "Alun McDonald / Oxfam East Africa",
+      "license": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Drilling_for_clean_water_(7534901370).jpg"
+    },
+    {
+      "asset": "tg_water_drilling.jpg",
+      "file": "Drilling for water in Djamde, outside of Kara, Togo.jpg",
+      "author": "Ekzouras123",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Drilling_for_water_in_Djamde,_outside_of_Kara,_Togo.jpg"
+    },
+    {
+      "asset": "ke_solar_install.jpg",
+      "file": "Solar Installation in Kenya.jpg",
+      "author": "PowerAfricaSolar",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Solar_Installation_in_Kenya.jpg"
+    },
+    {
+      "asset": "ke_workers_01.jpg",
+      "file": "Construction site workers loading water, sand, ballast and cememt into a concrete mixer in Embu, Kenya.jpg",
+      "author": "Mugambi Muriuki",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Construction_site_workers_loading_water,_sand,_ballast_and_cememt_into_a_concrete_mixer_in_Embu,_Kenya.jpg"
+    },
+    {
+      "asset": "ke_workers_2a.jpg",
+      "file": "Construction site workers loading water, sand, ballast and cememt into a concrete mixer in Embu, Kenya 2a.jpg",
+      "author": "Mugambi Muriuki",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Construction_site_workers_loading_water,_sand,_ballast_and_cememt_into_a_concrete_mixer_in_Embu,_Kenya_2a.jpg"
+    },
+    {
+      "asset": "ke_workers_3.jpg",
+      "file": "Construction site workers loading water, sand, ballast and cememt into a concrete mixer in Embu, Kenya 3.jpg",
+      "author": "Mugambi Muriuki",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Construction_site_workers_loading_water,_sand,_ballast_and_cememt_into_a_concrete_mixer_in_Embu,_Kenya_3.jpg"
+    },
+    {
+      "asset": "ke_workers_3a.jpg",
+      "file": "Construction site workers loading water, sand, ballast and cememt into a concrete mixer in Embu, Kenya 3a.jpg",
+      "author": "Mugambi Muriuki",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Construction_site_workers_loading_water,_sand,_ballast_and_cememt_into_a_concrete_mixer_in_Embu,_Kenya_3a.jpg"
+    },
+    {
+      "asset": "ke_workers_4.jpg",
+      "file": "Construction site workers loading water, sand, ballast and cememt into a concrete mixer in Embu, Kenya 4.jpg",
+      "author": "Mugambi Muriuki",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Construction_site_workers_loading_water,_sand,_ballast_and_cememt_into_a_concrete_mixer_in_Embu,_Kenya_4.jpg"
+    },
+    {
+      "asset": "ke_workers_4a.jpg",
+      "file": "Construction site workers loading water, sand, ballast and cememt into a concrete mixer in Embu, Kenya 4a.jpg",
+      "author": "Mugambi Muriuki",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Construction_site_workers_loading_water,_sand,_ballast_and_cememt_into_a_concrete_mixer_in_Embu,_Kenya_4a.jpg"
+    },
+    {
+      "asset": "ke_workers_5a.jpg",
+      "file": "Construction site workers loading water, sand, ballast and cememt into a concrete mixer in Embu, Kenya 5a.jpg",
+      "author": "Mugambi Muriuki",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Construction_site_workers_loading_water,_sand,_ballast_and_cememt_into_a_concrete_mixer_in_Embu,_Kenya_5a.jpg"
+    },
+    {
+      "asset": "ke_workers_6a.jpg",
+      "file": "Construction site workers loading water, sand, ballast and cememt into a concrete mixer in Embu, Kenya 6 a.jpg",
+      "author": "Mugambi Muriuki",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Construction_site_workers_loading_water,_sand,_ballast_and_cememt_into_a_concrete_mixer_in_Embu,_Kenya_6_a.jpg"
+    },
+    {
+      "asset": "ke_workers_7a.jpg",
+      "file": "Construction site workers loading water, sand, ballast and cememt into a concrete mixer in Embu, Kenya 7 a.jpg",
+      "author": "Mugambi Muriuki",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Construction_site_workers_loading_water,_sand,_ballast_and_cememt_into_a_concrete_mixer_in_Embu,_Kenya_7_a.jpg"
+    },
+    {
+      "asset": "ke_workers_8a.jpg",
+      "file": "Construction site workers loading water, sand, ballast and cememt into a concrete mixer in Embu, Kenya 8a.jpg",
+      "author": "Mugambi Muriuki",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Construction_site_workers_loading_water,_sand,_ballast_and_cememt_into_a_concrete_mixer_in_Embu,_Kenya_8a.jpg"
+    },
+    {
+      "asset": "ke_workers_9a.jpg",
+      "file": "Construction site workers loading water, sand, ballast and cememt into a concrete mixer in Embu, Kenya 9 a.jpg",
+      "author": "Mugambi Muriuki",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Construction_site_workers_loading_water,_sand,_ballast_and_cememt_into_a_concrete_mixer_in_Embu,_Kenya_9_a.jpg"
+    },
+    {
+      "asset": "ke_royalty_house_01.jpg",
+      "file": "Royalty House (Nairobi) + Imperial Chambers (Nairobi), 2025 (01).jpg",
+      "author": "Bahnfrend",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Royalty_House_(Nairobi)_%2B_Imperial_Chambers_(Nairobi),_2025_(01).jpg"
+    },
+    {
+      "asset": "ke_royalty_house_02.jpg",
+      "file": "Royalty House (Nairobi) + Imperial Chambers (Nairobi), 2025 (02).jpg",
+      "author": "Bahnfrend",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Royalty_House_(Nairobi)_%2B_Imperial_Chambers_(Nairobi),_2025_(02).jpg"
+    },
+    {
+      "asset": "ke_athi_river_bridge.jpg",
+      "file": "Athi River Super Bridge during construction.jpg",
+      "author": "Christian Odhiambo Akuku",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Athi_River_Super_Bridge_during_construction.jpg"
+    },
+    {
+      "asset": "ke_constructions_stage.jpg",
+      "file": "Constructions stage.jpg",
+      "author": "Christian Odhiambo Akuku",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Constructions_stage.jpg"
+    },
+    {
+      "asset": "ke_bridge_engineer.jpg",
+      "file": "Eng.Christian Odhiambo Akuku inspecting the finished piers.jpg",
+      "author": "Christian Odhiambo Akuku",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Eng.Christian_Odhiambo_Akuku_inspecting_the_finished_piers.jpg"
+    },
+    {
+      "asset": "ke_bridge_formworks.jpg",
+      "file": "Formworks assembly.jpg",
+      "author": "Christian Odhiambo Akuku",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Formworks_assembly.jpg"
+    },
+    {
+      "asset": "ke_bridge_girder_launch.jpg",
+      "file": "Girde launching.jpg",
+      "author": "Christian Odhiambo Akuku",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Girde_launching.jpg"
+    },
+    {
+      "asset": "ke_road_bulldozer.jpg",
+      "file": "Roads in Kenya 02.jpg",
+      "author": "flightlog",
+      "license": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Roads_in_Kenya_02.jpg"
+    },
+    {
+      "asset": "ke_front_loader.jpg",
+      "file": "Front loader at Lake Naivasha.jpg",
+      "author": "Jetam2",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Front_loader_at_Lake_Naivasha.jpg"
+    },
+    {
+      "asset": "ke_scaffolding_dusk.jpg",
+      "file": "2023 (challenge No. 3 - old unpublished pics ) - Day 138 - Scaffoldiing at dusk, Nairobi, Knya 2014 - Flickr - ambabheg.jpg",
+      "author": "Forbes Johnston",
+      "license": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:2023_(challenge_No._3_-_old_unpublished_pics_)_-_Day_138_-_Scaffoldiing_at_dusk,_Nairobi,_Knya_2014_-_Flickr_-_ambabheg.jpg"
+    },
+    {
+      "asset": "ke_athi_bridge_piers.jpg",
+      "file": "Athi river super bridge piers.jpg",
+      "author": "Christian Odhiambo Akuku",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Athi_river_super_bridge_piers.jpg"
+    },
+    {
+      "asset": "ke_ecosan_pits.jpg",
+      "file": "The beach site - the building of the two coral limestone lined pits of a Fossa alterna (5372105123).jpg",
+      "author": "SuSanA Secretariat",
+      "license": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:The_beach_site_-_the_building_of_the_two_coral_limestone_lined_pits_of_a_Fossa_alterna_(5372105123).jpg"
+    },
+    {
+      "asset": "za_apollo_converter_08.jpg",
+      "file": "Apollo converter station under construction 08.jpg",
+      "author": "Herbert Hönigsperger",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Apollo_converter_station_under_construction_08.jpg"
+    },
+    {
+      "asset": "za_cape_quarter_excavation.jpg",
+      "file": "Going deep - Cape Quarter Extension (2374582037).jpg",
+      "author": "warrenski",
+      "license": "CC BY-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Going_deep_-_Cape_Quarter_Extension_(2374582037).jpg"
+    },
+    {
+      "asset": "ke_greywater_treatment.jpg",
+      "file": "Greywater treatment system (4634602585).jpg",
+      "author": "SuSanA Secretariat",
+      "license": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Greywater_treatment_system_(4634602585).jpg"
+    },
+    {
+      "asset": "ke_water_quality_lab_technician.jpg",
+      "file": "Lab technician explaining about the water quality (7044513871).jpg",
+      "author": "SuSanA Secretariat",
+      "license": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Lab_technician_explaining_about_the_water_quality_(7044513871).jpg"
+    },
+    {
+      "asset": "ke_water_quality_reagents.jpg",
+      "file": "Reagents and apparatus used to analyse the water quality (7044515861).jpg",
+      "author": "SuSanA Secretariat",
+      "license": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Reagents_and_apparatus_used_to_analyse_the_water_quality_(7044515861).jpg"
+    },
+    {
+      "asset": "ke_facultative_pond.jpg",
+      "file": "Facultative pond (6898412198).jpg",
+      "author": "SuSanA Secretariat",
+      "license": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Facultative_pond_(6898412198).jpg"
+    },
+    {
+      "asset": "ke_water_pump_installation.jpg",
+      "file": "Installation of water pumps and motors. 01.jpg",
+      "author": "Wanderi Wachira",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Installation_of_water_pumps_and_motors._01.jpg"
+    },
+    {
+      "asset": "ke_water_pump_mau.jpg",
+      "file": "Water pump running through the mau forest.jpg",
+      "author": "Bett Duncan",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Water_pump_running_through_the_mau_forest.jpg"
+    },
+    {
+      "asset": "ke_pump_service_flow.jpg",
+      "file": "Lady Eng 5.jpg",
+      "author": "MildredOndusi",
+      "license": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Lady_Eng_5.jpg"
+    },
+    {
+      "asset": "ke_water_access_machakos.jpg",
+      "file": "Water access and irrigation is the biggest challenge (5111416419).jpg",
+      "author": "McKay Savage",
+      "license": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Water_access_and_irrigation_is_the_biggest_challenge_(5111416419).jpg"
+    },
+    {
+      "asset": "ke_rainwater_nakuru.jpg",
+      "file": "Rainwater system at nursery house - Nakuru London (ROSA project) (3449001593).jpg",
+      "author": "SuSanA Secretariat",
+      "license": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Rainwater_system_at_nursery_house_-_Nakuru_London_(ROSA_project)_(3449001593).jpg"
+    }
+  ]
+}
