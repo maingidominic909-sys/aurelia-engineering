@@ -3279,3 +3279,11 @@ figcaption { font-size: 9px; line-height: 1.5; }
   .hero-engineering .hero-words .eyebrow,
   .hero-engineering .hero-words .line-link { color: var(--field-blue); }
 }
+
+@media (max-width: 740px) {
+  .hero-engineering .hero-words { background: #1d2427 !important; color: #fff !important; }
+  .hero-engineering .hero-words h1 { color: #fff !important; }
+  .hero-engineering .hero-words p { color: #d5dbdc !important; }
+  .hero-engineering .hero-words .eyebrow,
+  .hero-engineering .hero-words .line-link { color: #87c8f0 !important; }
+}
