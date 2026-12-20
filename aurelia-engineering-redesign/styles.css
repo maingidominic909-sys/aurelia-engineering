@@ -3081,3 +3081,31 @@ figcaption { font-size: 9px; line-height: 1.5; }
  .hero-engineering .hero-words .eyebrow{margin-bottom:16px!important;font-size:9px!important}
  .hero-engineering .hero-media figcaption{left:12px!important;bottom:8px!important;max-width:calc(100% - 24px)!important}
 }
+
+
+/* Final proportion corrections after live browser inspection */
+@media(min-width:741px){
+ .hero-signature{
+  height:min(850px,calc(100svh - 68px))!important;
+  min-height:min(720px,calc(100svh - 68px))!important;
+ }
+ .hero-signature .hero-layout{
+  height:100%!important;min-height:0!important;
+  grid-template:"scene" minmax(0,1fr)/minmax(0,1fr)!important;
+ }
+ .hero-signature .hero-media{inset:0!important;width:auto!important;height:auto!important}
+ .hero-signature .hero-words{
+  padding:70px clamp(32px,7.2vw,112px) 84px!important;
+  height:auto!important;min-height:0!important;
+ }
+ .hero-engineering .hero-layout{
+  grid-template-columns:minmax(0,.98fr) minmax(0,1.02fr)!important;
+  grid-template-rows:700px!important;
+ }
+ .hero-engineering .hero-words{padding:48px clamp(32px,4.2vw,64px)!important}
+ .hero-engineering h1{font-size:clamp(50px,4.8vw,70px)!important;max-width:540px!important}
+}
+@media(max-width:740px){
+ .hero-signature .hero-layout{grid-template:"scene" minmax(690px,calc(100svh - 48px))/minmax(0,1fr)!important}
+ .hero-signature .hero-words{padding:80px 24px 68px!important}
+}
