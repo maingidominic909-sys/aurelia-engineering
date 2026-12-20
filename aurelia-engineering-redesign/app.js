@@ -25,7 +25,7 @@ const core = [
  ['Borehole testing & development','Understand borehole yield and performance before putting a source into service.','ai_yield',1],
  ['Pump installation','Select and install pumping systems to suit the source, duty and available power.','ai_pump',2],
  ['Water storage & distribution','Connect the source to the point of use through tanks, pipelines and reticulation.','ai_storage',3],
- ['Water treatment','Assess water quality and specify treatment around the intended use.','ai_treatment',4]
+ ['Water treatment','Assess water quality and specify treatment around the intended use.','ai_final_folio_treatment',4]
 ];
 const home = () => `${hero('signature','BOREHOLE DRILLING  /  GROUNDWATER  /  WATER SYSTEMS','Water begins<br><em>beneath the surface.</em>',photo('et_signature','Water-well drilling · Dire Dawa, Ethiopia · Reference photograph',true),link('Explore our water services','/services','button'),'Groundwater assessment, borehole drilling and complete water systems — planned around the demands of each site.')}
 <section class="section field"><div class="wrap field-inner"><div class="section-head"><div>${label('01 / The work')}<h2>From the first survey<br>to a <em>reliable source.</em></h2></div><p>Water projects require sound decisions at every stage. Explore the work involved in developing and putting a borehole into service.</p></div><div class="field-grid home-photo-essay">${photo('dj_fieldwork','Drilling-fluid assessment · Djibouti · Reference')}${photo('ke_storage_inspection','Water storage inspection · Kenya · Reference')}${photo('ug_rwamwanja_water','Community water point · Uganda · Reference')}</div></div></section>
@@ -44,7 +44,7 @@ const services = () => `${hero('engineering','WATER ENGINEERING  /  SERVICE CAPA
 const folio = [
  ['Borehole Drilling','Drilling operations','ai_final_folio_drilling'],
  ['Water Supply','Storage and distribution','ai_final_folio_water'],
- ['Water Treatment','Treatment infrastructure','ai_final_folio_treatment']
+ ['Water Treatment','Treatment infrastructure','ai_new_waterworks']
 ];
 const projects = () => `${hero('portfolio','PROJECT REFERENCES  /  FIELD & INFRASTRUCTURE','Engineering in <em>context.</em>',photo('ai_final_contact','Site assessment concept · AI-generated illustration',true),link('Explore the references','#reference-gallery'),'A visual index of engineering environments and water infrastructure concepts. These are reference images, not completed Aurelia projects.')}
 <section class="wrap folio-section" id="reference-gallery" aria-label="Reference gallery"><div class="filters" aria-label="Filter reference gallery">${['All references',...folio.map(f=>f[0])].map((n,i)=>`<button data-filter="${i-1}" aria-pressed="${!i}">${n}</button>`).join('')}</div><div class="folio-grid">${folio.map(([cat,name,key],i)=>`<article data-folio="${i}"><button class="folio-button" data-project="${i}">${photo(key,'',i===0)}<span class="folio-label"><span>${num(i)} / ${cat}</span><span>Reference ↗</span></span><strong>${name}</strong></button></article>`).join('')}</div></section>${cta()}`;
