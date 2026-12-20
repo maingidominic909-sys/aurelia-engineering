@@ -2909,3 +2909,38 @@ figcaption { font-size: 9px; line-height: 1.5; }
  .field-grid>.photo:nth-child(3){grid-column:2;grid-row:2}
  .feature-statement{width:calc(100% - 32px);padding:28px 22px}
 }
+
+
+/* Desktop hero correction: keep Projects and Equipment within a deliberate two-column frame. */
+@media(min-width:741px){
+ .hero-portfolio .hero-layout{
+  display:grid!important;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr)!important;
+  align-items:stretch!important;min-height:700px!important;height:700px!important;
+  padding:0!important;gap:0!important;
+ }
+ .hero-portfolio .hero-words{
+  display:flex!important;flex-direction:column!important;justify-content:center!important;
+  width:auto!important;max-width:none!important;margin:0!important;padding:clamp(38px,5vw,76px)!important;
+  align-self:stretch!important;
+ }
+ .hero-portfolio .hero-media{grid-column:2!important;grid-row:1!important;height:700px!important;min-height:0!important;width:100%!important}
+ .hero-portfolio .hero-media>.photo,.hero-portfolio .hero-media>.photo .frame{height:100%!important;min-height:0!important}
+ .hero-machinery .hero-layout{
+  display:grid!important;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr)!important;
+  align-items:stretch!important;min-height:700px!important;height:700px!important;padding:0!important;gap:0!important;
+ }
+ .hero-machinery .hero-words{
+  grid-column:1!important;grid-row:1!important;display:flex!important;flex-direction:column!important;
+  justify-content:center!important;margin:0!important;padding:clamp(38px,5vw,76px)!important;
+ }
+ .hero-machinery .hero-media{
+  grid-column:2!important;grid-row:1!important;display:block!important;height:700px!important;
+  min-height:0!important;width:100%!important;padding:0!important;
+ }
+ .hero-machinery .hero-media>.photo,.hero-machinery .hero-media>.photo .frame{height:100%!important;min-height:0!important}
+}
+@media(max-width:740px){
+ .hero-portfolio .hero-layout,.hero-machinery .hero-layout{display:flex!important;flex-direction:column!important;height:auto!important;min-height:0!important}
+ .hero-portfolio .hero-media,.hero-machinery .hero-media{height:clamp(270px,78vw,390px)!important;min-height:0!important;width:100%!important}
+ .hero-machinery .hero-words{display:flex!important;flex-direction:column!important;margin:0!important;padding:36px 24px 44px!important}
+}
