@@ -2260,3 +2260,318 @@ figcaption { font-size: 9px; line-height: 1.5; }
     line-height: 1.65;
   }
 }
+
+
+/* Aurelia art direction pass — stronger image hierarchy and distinct page identities. */
+@media (min-width: 741px) {
+  .hero-signature {
+    width: 100%;
+    margin: 0 0 clamp(64px, 8vw, 124px);
+    background: #101a20;
+  }
+  .hero-signature .hero-layout {
+    width: 100%;
+    min-height: min(790px, 76vw);
+    height: min(790px, 76vw);
+    max-height: 790px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "home-scene";
+    position: relative;
+    overflow: hidden;
+  }
+  .hero-signature .hero-media {
+    grid-area: home-scene;
+    display: block;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+  }
+  .hero-signature .hero-media .photo,
+  .hero-signature .hero-media .frame {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    --ratio: auto;
+  }
+  .hero-signature .hero-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 52%;
+  }
+  .hero-signature .hero-media::after {
+    background: linear-gradient(90deg, rgba(7,15,20,.86) 0%, rgba(7,15,20,.63) 36%, rgba(7,15,20,.08) 78%), linear-gradient(0deg, rgba(7,15,20,.46), transparent 40%);
+  }
+  .hero-signature .hero-words {
+    grid-area: home-scene;
+    align-self: center;
+    justify-self: start;
+    position: relative;
+    z-index: 2;
+    width: min(760px, 56vw);
+    margin: 0;
+    padding: 90px 0 96px clamp(36px, 8.5vw, 138px);
+  }
+  .hero-signature .hero-words .eyebrow {
+    margin-bottom: 26px;
+    color: #b9ddf3;
+    letter-spacing: .17em;
+    font-size: 10px;
+  }
+  .hero-signature h1 {
+    max-width: 8ch;
+    color: #fff;
+    font-size: clamp(76px, 8vw, 132px);
+    line-height: .88;
+    letter-spacing: -.067em;
+    text-wrap: balance;
+  }
+  .hero-signature .hero-words p {
+    max-width: 39ch;
+    margin-top: 25px;
+    color: rgba(255,255,255,.9);
+    font-size: clamp(16px, 1.2vw, 19px);
+    line-height: 1.65;
+  }
+  .hero-signature .hero-words .button {
+    margin-top: 30px;
+  }
+  .hero-signature .hero-media figcaption {
+    right: clamp(28px, 5vw, 76px);
+    bottom: 25px;
+    color: rgba(255,255,255,.78);
+    z-index: 2;
+  }
+
+  /* About is deliberately not another cinematic homepage hero. */
+  .hero-people {
+    width: min(100% - var(--gutter) * 2, 1480px);
+    margin: clamp(54px, 6vw, 94px) auto clamp(82px, 10vw, 150px);
+    background: #f3f1eb;
+    color: #1c282e;
+  }
+  .hero-people .hero-layout {
+    display: grid;
+    grid-template-columns: minmax(360px, .78fr) minmax(0, 1.22fr);
+    grid-template-areas: "about-copy about-image";
+    min-height: 650px;
+    overflow: hidden;
+    background: #f3f1eb;
+    color: #1c282e;
+  }
+  .hero-people .hero-words {
+    grid-area: about-copy;
+    align-self: center;
+    justify-self: stretch;
+    width: auto;
+    max-width: none;
+    margin: 0;
+    padding: clamp(48px, 5vw, 82px);
+    color: #1c282e;
+  }
+  .hero-people .hero-words .eyebrow {
+    color: #176da9;
+    margin-bottom: 26px;
+    letter-spacing: .15em;
+    font-size: 10px;
+  }
+  .hero-people .hero-words h1 {
+    max-width: 8ch;
+    margin: 0;
+    color: #17252d;
+    font-size: clamp(58px, 6vw, 94px);
+    line-height: .91;
+    letter-spacing: -.06em;
+  }
+  .hero-people .hero-words p {
+    max-width: 35ch;
+    margin-top: 26px;
+    color: #586268;
+    font-size: 16px;
+    line-height: 1.75;
+  }
+  .hero-people .hero-media {
+    grid-area: about-image;
+    display: block;
+    position: relative;
+    min-width: 0;
+    height: 100%;
+    min-height: 650px;
+    padding: 0;
+  }
+  .hero-people .hero-media .photo:first-child {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+  }
+  .hero-people .hero-media .photo:first-child .frame {
+    width: 100%;
+    height: 100%;
+    min-height: 650px;
+    --ratio: auto;
+  }
+  .hero-people .hero-media .photo:first-child img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 50%;
+  }
+  .hero-people .hero-media .photo:last-child { display: none; }
+  .hero-people .hero-media::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0;
+    height: 22%;
+    background: linear-gradient(0deg, rgba(8,18,24,.42), transparent);
+    pointer-events: none;
+  }
+  .hero-people .hero-media figcaption {
+    left: 26px;
+    right: 26px;
+    bottom: 22px;
+    color: #fff;
+    z-index: 2;
+    font-size: 9px;
+  }
+}
+@media (max-width: 740px) {
+  .hero-signature .hero-layout {
+    min-height: 680px;
+    height: min(790px, 92svh);
+  }
+  .hero-signature .hero-media .photo,
+  .hero-signature .hero-media .frame {
+    height: 100%;
+    min-height: 0;
+    --ratio: auto;
+  }
+  .hero-signature .hero-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 48%;
+  }
+  .hero-signature .hero-words {
+    align-self: end;
+    padding: 160px 24px 76px;
+  }
+  .hero-signature h1 {
+    max-width: 8ch;
+    font-size: clamp(55px, 12vw, 78px);
+    line-height: .91;
+  }
+  .hero-signature .hero-words p {
+    max-width: 34ch;
+    font-size: 14px;
+    line-height: 1.55;
+  }
+  .hero-people {
+    width: 100%;
+    margin: 0 0 54px;
+    background: #f3f1eb;
+  }
+  .hero-people .hero-layout {
+    display: flex;
+    flex-direction: column-reverse;
+    background: #f3f1eb;
+    color: #1c282e;
+  }
+  .hero-people .hero-media {
+    display: block;
+    width: 100%;
+    padding: 0;
+  }
+  .hero-people .hero-media .photo:first-child {
+    display: block;
+    width: 100%;
+    margin: 0;
+    --ratio: 1.18;
+  }
+  .hero-people .hero-media .photo:first-child .frame {
+    --ratio: 1.18;
+  }
+  .hero-people .hero-media .photo:last-child { display: none; }
+  .hero-people .hero-media::after { display: none; }
+  .hero-people .hero-media figcaption {
+    left: 16px;
+    right: 16px;
+    bottom: 12px;
+    color: white;
+    text-align: left;
+    font-size: 8px;
+  }
+  .hero-people .hero-words {
+    width: 100%;
+    max-width: none;
+    padding: 48px 24px 42px;
+    background: #f3f1eb;
+    color: #1c282e;
+  }
+  .hero-people .hero-words .eyebrow { color: #176da9; }
+  .hero-people .hero-words h1 {
+    max-width: 9ch;
+    font-size: clamp(48px, 11vw, 68px);
+    line-height: .94;
+    color: #17252d;
+  }
+  .hero-people .hero-words p { color: #586268; }
+  .field-grid {
+    grid-template-columns: 1.2fr .8fr;
+    gap: 12px;
+  }
+  .field-grid .photo:first-child { grid-column: 1 / -1; }
+  .field-grid .photo:nth-child(2),
+  .field-grid .photo:nth-child(3) { margin: 0; max-width: none; }
+  .field-grid .photo:nth-child(4) { grid-column: 1 / -1; margin: 0; }
+}
+@media (min-width: 741px) {
+  .field-grid {
+    grid-template-columns: 1.35fr .72fr .92fr;
+    grid-template-rows: auto auto;
+    column-gap: clamp(16px, 2vw, 30px);
+    row-gap: 28px;
+    align-items: start;
+  }
+  .field-grid .photo:first-child {
+    grid-column: 1 / 3;
+    grid-row: 1;
+    --ratio: 1.75;
+  }
+  .field-grid .photo:nth-child(2) {
+    grid-column: 3;
+    grid-row: 1;
+    margin-top: 72px;
+    --ratio: .92;
+  }
+  .field-grid .photo:nth-child(3) {
+    grid-column: 1;
+    grid-row: 2;
+    margin-top: -22px;
+    max-width: 86%;
+    --ratio: 1.12;
+  }
+  .field-grid .photo:nth-child(4) {
+    grid-column: 2 / 4;
+    grid-row: 2;
+    margin-top: 28px;
+    --ratio: 2.05;
+  }
+  .home-about {
+    display: grid;
+    grid-template-columns: minmax(0, 1.12fr) minmax(320px, .88fr);
+    gap: clamp(48px, 8vw, 128px);
+  }
+  .home-about > .photo { --ratio: 1.28; }
+  .home-about > div { align-self: center; }
+}
+.editorial-hero h1 { text-wrap: balance; }
+.editorial-hero .eyebrow { font-weight: 700; }
+.scope h3 { font-family: var(--sans); font-size: clamp(17px, 1.35vw, 21px); font-weight: 650; letter-spacing: -.025em; line-height: 1.25; }
+.scope p { max-width: 48ch; font-size: 14px; line-height: 1.65; }
+.section-head p { max-width: 42ch; font-size: 15px; line-height: 1.7; }
+.about-process h2 { max-width: 11ch; }
