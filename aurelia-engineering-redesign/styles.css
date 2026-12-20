@@ -3271,3 +3271,11 @@ figcaption { font-size: 9px; line-height: 1.5; }
   .service-index-note { min-height: 190px; margin-top: 19px; }
   .service-index .scope { grid-template-columns: 27px minmax(0,1fr) 18px; }
 }
+
+@media (max-width: 740px) {
+  .hero-engineering .hero-words { background: var(--field); color: #fff; }
+  .hero-engineering .hero-words h1 { color: #fff; }
+  .hero-engineering .hero-words p { color: var(--field-copy); }
+  .hero-engineering .hero-words .eyebrow,
+  .hero-engineering .hero-words .line-link { color: var(--field-blue); }
+}
